@@ -15,6 +15,11 @@ export class BlogController {
     return res.status(HttpStatus.OK).json(posts);
   }
 
+  @Get('search')
+  async searchPosts(@Query('q') query: string) {
+    return this.blogService.searchPosts(query);
+  }
+
   // Fetch a particular post using ID
   @Get('post/:postID')
   async getPost(@Res() res, @Param('postID', new ValidateObjectId()) postID) {

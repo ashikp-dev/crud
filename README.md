@@ -28,6 +28,16 @@
 
 [Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
 
+## Blog API
+
+Search blog posts by title, description, body, or author:
+
+```http
+GET /blog/search?q=nestjs
+```
+
+The search is case-insensitive, treats the query as literal text, and returns at most 50 posts. The `q` parameter must contain 1–100 non-whitespace characters.
+
 ## Installation
 
 ```bash

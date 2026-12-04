@@ -1,0 +1,11 @@
+# Comments start with a hash symbol
+# Ignore a specific file (e.g., environment secrets)
+.env
+# Ignore all files ending in .log
+*.log
+# Ignore an entire directory (trailing slash)
+node_modules/
+# Ignore the build folder only in the root directory
+/dist/
+# Exception: track this file even though *.log is ignored
+!important.log
