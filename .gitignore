@@ -1,6 +1,9 @@
 # Comments start with a hash symbol
 # Ignore a specific file (e.g., environment secrets)
 .env
+.env.*
+!.env.example
+*.zip
 # Ignore all files ending in .log
 *.log
 # Ignore an entire directory (trailing slash)
